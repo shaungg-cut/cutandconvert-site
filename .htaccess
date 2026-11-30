@@ -1,8 +1,16 @@
-# Force HTTPS and the non-www domain
 RewriteEngine On
-RewriteCond %{HTTPS} off [OR]
-RewriteCond %{HTTP_HOST} ^www\. [NC]
-RewriteRule ^ https://cutandconvert.com%{REQUEST_URI} [L,R=301]
+
+# Drop www (keeps any subdomain, e.g. bounce.)
+RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+RewriteRule ^ https://%1%{REQUEST_URI} [L,R=301]
+
+# Force HTTPS
+RewriteCond %{HTTPS} off
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# cutandconvert.com/bounce/ lives at bounce.cutandconvert.com
+RewriteCond %{HTTP_HOST} ^cutandconvert\.com$ [NC]
+RewriteRule ^bounce(/.*)?$ https://bounce.cutandconvert.com$1 [L,R=301]
 
 # Tell browsers to always use HTTPS for this site
 <IfModule mod_headers.c>

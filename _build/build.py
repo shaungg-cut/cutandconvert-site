@@ -80,7 +80,7 @@ FOOTER = f"""
 </footer>
 """
 
-SERVICE = {"local": "local", "ecommerce": "ecommerce", "youtube": "youtube"}
+SERVICE = {"bounce": "local", "local": "local", "ecommerce": "ecommerce", "youtube": "youtube"}
 
 def page(path, title, desc, active, body, scripts=""):
     html = head(title, desc) + header(active) + "\n<main>\n" + body + "\n</main>\n" + FOOTER + scripts + "\n</body>\n</html>\n"
@@ -108,12 +108,15 @@ def page(path, title, desc, active, body, scripts=""):
     html = re.sub(r'<section class="([^"]*)"', fix, html)
     svc = SERVICE.get(active)
     html = html.replace('href="#contact"', f'href="/contact/?service={svc}"' if svc else 'href="/contact/"')
+    if active == "bounce":
+        # Served from bounce.cutandconvert.com, so point shared links and assets at the main site
+        html = re.sub(r'(href|src)="/', r'\1="https://cutandconvert.com/', html)
     out = REPO / path
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(html)
     print("wrote", out)
 
-for name in ["home", "local", "ecommerce", "youtube", "about", "contact", "thanks"]:
+for name in ["home", "local", "ecommerce", "youtube", "about", "contact", "thanks", "bounce"]:
     mod = {}
     exec((HERE / f"{name}.py").read_text(), {"MARQUEE": MARQUEE, "cta": cta}, mod)
     page(mod["PATH"], mod["TITLE"], mod["DESC"], mod["ACTIVE"], mod["BODY"], mod.get("SCRIPTS", ""))
