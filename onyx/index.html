@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Onyx Straps · Google Ads Report · November 2026 | Cut &amp; Convert</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #16213E; --muted: #4F566A; --coral: #FF5A3C; --sand: #F6F2EC; --line: #E6E1D8; --white: #FFFFFF;
+      --s-search: #3B5BA5; --s-shop: #E8553A;
+      --serif: 'DM Serif Display', Georgia, serif; --sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--white); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    h1, h2, h3 { font-family: var(--serif); font-weight: 400; margin: 0; line-height: 1.12; }
+    p { margin: 0; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+    .muted { color: var(--muted); }
+    .num { font-variant-numeric: tabular-nums; }
+
+    header { border-bottom: 1px solid var(--line); }
+    header .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding-top: 18px; padding-bottom: 18px; }
+    .logo { display: inline-flex; align-items: baseline; gap: 8px; font-family: var(--serif); font-size: 26px; line-height: 1; color: var(--ink); text-decoration: none; }
+    .amp { position: relative; display: inline-block; color: var(--coral); font-style: italic; }
+    .amp::after { content: ""; position: absolute; left: -4px; right: -4px; top: 50%; height: 3px; background: var(--white); transform: rotate(-30deg); }
+    .prepared { font-size: 14px; color: var(--muted); }
+    .prepared strong { color: var(--ink); font-weight: 600; }
+
+    .hero { background: var(--sand); padding: 56px 0 48px; }
+    .eyebrow { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+    .hero h1 { font-size: clamp(34px, 5vw, 52px); margin-top: 10px; max-width: 760px; }
+    .hero h1 em { color: #D2381C; }
+    .hero .lede { margin-top: 16px; font-size: 18px; max-width: 680px; color: var(--muted); }
+
+    .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 36px; }
+    .kpi { background: var(--white); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; }
+    .kpi .label { font-size: 13px; color: var(--muted); font-weight: 500; }
+    .kpi .value { font-family: var(--serif); font-size: 34px; line-height: 1.1; margin-top: 6px; }
+    .kpi.hero-kpi { background: var(--ink); border-color: var(--ink); color: var(--white); }
+    .kpi.hero-kpi .label { color: #C9CEDB; }
+
+    section.block { padding: 56px 0; border-bottom: 1px solid var(--line); }
+    section.block h2 { font-size: clamp(26px, 3.4vw, 36px); }
+    section.block .intro { margin-top: 10px; max-width: 680px; }
+
+    .split-chart { margin-top: 28px; display: grid; gap: 22px; max-width: 760px; }
+    .bar-row .bar-label { display: flex; justify-content: space-between; font-size: 14px; font-weight: 600; margin-bottom: 8px; }
+    .bar { display: flex; gap: 2px; height: 36px; }
+    .seg { position: relative; height: 100%; cursor: default; }
+    .seg:first-child { border-radius: 4px 0 0 4px; }
+    .seg:last-child { border-radius: 0 4px 4px 0; }
+    .seg.search { background: var(--s-search); }
+    .seg.shop { background: var(--s-shop); }
+    .seg .tip { display: none; position: absolute; bottom: calc(100% + 8px); left: 50%; transform: translateX(-50%); white-space: nowrap; background: var(--ink); color: var(--white); font-size: 13px; padding: 6px 10px; border-radius: 8px; z-index: 2; }
+    .seg:hover .tip, .seg:focus .tip { display: block; }
+    .bar-values { display: flex; justify-content: space-between; font-size: 14px; color: var(--muted); margin-top: 6px; }
+    .legend { display: flex; gap: 20px; font-size: 14px; margin-top: 4px; }
+    .legend span { display: inline-flex; align-items: center; gap: 8px; }
+    .legend i { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+
+    .camps { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 28px; }
+    .camp { border: 1px solid var(--line); border-radius: 16px; padding: 24px; }
+    .camp-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+    .camp h3 { font-size: 24px; }
+    .tag { font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: var(--sand); white-space: nowrap; }
+    .tag .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; vertical-align: 1px; }
+    .camp dl { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px 12px; margin: 20px 0; }
+    .camp dt { font-size: 12px; color: var(--muted); }
+    .camp dd { margin: 0; font-size: 20px; font-weight: 600; }
+    .camp dl .hl { background: var(--sand); border-radius: 10px; padding: 8px 10px; margin: -8px -10px; }
+    .camp dl .hl dd { color: #D2381C; }
+    td:nth-child(8), td:nth-child(9) { font-weight: 600; }
+    .camp p { font-size: 15px; }
+    .camp p + p { margin-top: 10px; }
+
+    table { width: 100%; border-collapse: collapse; margin-top: 24px; font-size: 14px; }
+    th, td { text-align: right; padding: 12px 10px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+    th:first-child, td:first-child { text-align: left; }
+    th { font-size: 12px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+    tr.total td { font-weight: 600; border-bottom: 0; }
+    .table-scroll { overflow-x: auto; }
+
+    .steps { display: grid; gap: 14px; margin-top: 28px; counter-reset: s; }
+    .step { display: grid; grid-template-columns: 48px 1fr; gap: 16px; padding: 22px; border: 1px solid var(--line); border-radius: 16px; background: var(--white); }
+    .step::before { counter-increment: s; content: "0" counter(s); font-family: var(--serif); font-size: 28px; color: #D2381C; line-height: 1; }
+    .step h3 { font-size: 21px; }
+    .step p { margin-top: 6px; font-size: 15px; }
+    .tinted { background: var(--sand); }
+
+    footer { padding: 32px 0 48px; font-size: 14px; color: var(--muted); }
+    footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+    footer a { color: var(--ink); }
+
+    @media (max-width: 860px) {
+      .kpis { grid-template-columns: repeat(2, 1fr); }
+      .camps { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 420px) {
+      .kpi .value { font-size: 28px; }
+      .camp dl { grid-template-columns: 1fr 1fr; }
+    }
+    @media print {
+      .hero, .tinted { background: none; }
+      section.block { padding: 32px 0; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="Cut &amp; Convert"><span>Cut</span><span class="amp">&amp;</span><span>Convert</span></a>
+    <p class="prepared">Prepared for <strong>Onyx Straps</strong> · Google Ads · Nov 1 to 30, 2026</p>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">November performance report</p>
+      <h1><em>9.17x ROAS</em> at a <em>$7.54 CPA</em>.</h1>
+      <p class="lede">$558 in ad spend drove $5,119 in sales and 74 purchases. Every dollar spent on Google Ads brought back $9.17, and each purchase cost $7.54 to win. Brand Search did most of the work, and Shopping got your products in front of 82,000+ shoppers in its first month.</p>
+
+      <div class="kpis">
+        <div class="kpi hero-kpi"><p class="label">ROAS (return on ad spend)</p><p class="value num">9.17x</p></div>
+        <div class="kpi hero-kpi"><p class="label">CPA (cost per purchase)</p><p class="value num">$7.54</p></div>
+        <div class="kpi"><p class="label">Revenue</p><p class="value num">$5,119</p></div>
+        <div class="kpi"><p class="label">Ad spend</p><p class="value num">$558</p></div>
+        <div class="kpi"><p class="label">Purchases</p><p class="value num">74</p></div>
+        <div class="kpi"><p class="label">Avg. order value</p><p class="value num">$69.18</p></div>
+        <div class="kpi"><p class="label">Clicks</p><p class="value num">826</p></div>
+        <div class="kpi"><p class="label">Impressions</p><p class="value num">83,811</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <h2>Where the budget went vs. where sales came from</h2>
+      <p class="intro muted">Shopping took most of the spend while it was building reach. Brand Search took a small slice of the budget and brought in nearly three quarters of sales.</p>
+
+      <div class="split-chart" role="img" aria-label="Share of spend: Brand Search 11.8%, Shopping 88.2%. Share of revenue: Brand Search 72.7%, Shopping 27.3%.">
+        <div class="legend" aria-hidden="true">
+          <span><i style="background:var(--s-search)"></i>Brand Search</span>
+          <span><i style="background:var(--s-shop)"></i>Shopping</span>
+        </div>
+        <div class="bar-row">
+          <p class="bar-label"><span>Share of ad spend</span><span class="num">$558.20</span></p>
+          <div class="bar">
+            <div class="seg search" style="width:11.8%" tabindex="0"><span class="tip">Brand Search · $65.82 · 11.8%</span></div>
+            <div class="seg shop" style="width:88.2%" tabindex="0"><span class="tip">Shopping · $492.38 · 88.2%</span></div>
+          </div>
+          <p class="bar-values num"><span>Search 11.8%</span><span>Shopping 88.2%</span></p>
+        </div>
+        <div class="bar-row">
+          <p class="bar-label"><span>Share of revenue</span><span class="num">$5,119.31</span></p>
+          <div class="bar">
+            <div class="seg search" style="width:72.7%" tabindex="0"><span class="tip">Brand Search · $3,722.61 · 72.7%</span></div>
+            <div class="seg shop" style="width:27.3%" tabindex="0"><span class="tip">Shopping · $1,396.70 · 27.3%</span></div>
+          </div>
+          <p class="bar-values num"><span>Search 72.7%</span><span>Shopping 27.3%</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <h2>Campaign breakdown</h2>
+      <div class="camps">
+        <article class="camp">
+          <div class="camp-head">
+            <h3>Brand Search</h3>
+            <span class="tag"><span class="dot" style="background:var(--s-search)"></span>Active · $5/day</span>
+          </div>
+          <dl class="num">
+            <div><dt>Spend</dt><dd>$65.82</dd></div>
+            <div><dt>Revenue</dt><dd>$3,722.61</dd></div>
+            <div class="hl"><dt>ROAS</dt><dd>56.56x</dd></div>
+            <div><dt>Purchases</dt><dd>58</dd></div>
+            <div class="hl"><dt>CPA</dt><dd>$1.13</dd></div>
+            <div><dt>Click-through rate</dt><dd>37.5%</dd></div>
+          </dl>
+          <p class="muted">When people search "Onyx" on Google, this campaign makes sure your site is the first thing they see, ahead of resellers and competitors bidding on your name. We showed up for 77% of those searches and took the top spot 68% of the time.</p>
+          <p class="muted">Most of these shoppers already knew Onyx, so the return is high by nature. Its job is to protect sales you've earned, at a very low cost.</p>
+        </article>
+        <article class="camp">
+          <div class="camp-head">
+            <h3>Shopping</h3>
+            <span class="tag"><span class="dot" style="background:var(--s-shop)"></span>Paused · $55/day</span>
+          </div>
+          <dl class="num">
+            <div><dt>Spend</dt><dd>$492.38</dd></div>
+            <div><dt>Revenue</dt><dd>$1,396.70</dd></div>
+            <div class="hl"><dt>ROAS</dt><dd>2.84x</dd></div>
+            <div><dt>Purchases</dt><dd>16</dd></div>
+            <div class="hl"><dt>CPA</dt><dd>$30.77</dd></div>
+            <div><dt>Avg. order value</dt><dd>$87.29</dd></div>
+          </dl>
+          <p class="muted">Launched November 2, Shopping put your products, prices and photos in front of 82,811 shoppers and drove 451 visits. Orders from Shopping averaged $87, about $23 more than Brand Search orders.</p>
+          <p class="muted">It was limited by budget and showed for about 12% of the searches it qualified for, so there's room to grow once it's relaunched.</p>
+        </article>
+      </div>
+
+      <div class="table-scroll">
+        <table class="num">
+          <caption class="eyebrow" style="text-align:left;caption-side:top;padding-bottom:4px">Full numbers</caption>
+          <thead><tr><th>Campaign</th><th>Spend</th><th>Impr.</th><th>Clicks</th><th>CTR</th><th>Purchases</th><th>Revenue</th><th>ROAS</th><th>CPA</th><th>Impr. share</th></tr></thead>
+          <tbody>
+            <tr><td>Brand Search</td><td>$65.82</td><td>1,000</td><td>375</td><td>37.5%</td><td>58</td><td>$3,722.61</td><td>56.56x</td><td>$1.13</td><td>77.3%</td></tr>
+            <tr><td>Shopping</td><td>$492.38</td><td>82,811</td><td>451</td><td>0.54%</td><td>16</td><td>$1,396.70</td><td>2.84x</td><td>$30.77</td><td>11.6%</td></tr>
+            <tr class="total"><td>Total</td><td>$558.20</td><td>83,811</td><td>826</td><td>0.99%</td><td>74</td><td>$5,119.31</td><td>9.17x</td><td>$7.54</td><td>12.0%</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="block tinted">
+    <div class="wrap">
+      <h2>What's next for December</h2>
+      <p class="intro muted">December is peak gifting season. Here's how we plan to build on November.</p>
+      <div class="steps">
+        <div class="step"><div><h3>Capture more brand searches</h3><p class="muted">Brand Search missed about 23% of searches for Onyx. A small budget increase closes that gap at a CPA around $1.</p></div></div>
+        <div class="step"><div><h3>Relaunch Shopping with an optimized feed</h3><p class="muted">Sharper product titles, cleaner images and the right Google product categories for belts, wraps and straps, to bring Shopping's $30.77 CPA down and its 2.84x ROAS up.</p></div></div>
+        <div class="step"><div><h3>Lean into best sellers for the holidays</h3><p class="muted">Put more budget behind the products and price points that sold in November, timed around holiday shipping cutoffs.</p></div></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Source: Google Ads, November 1 to 30, 2026. Revenue is conversion value reported by Google Ads.</span>
+    <span>Questions? <a href="mailto:shaunmalinao@gmail.com?subject=Onyx%20November%20report">Email Shaun</a></span>
+  </div>
+</footer>
+</body>
+</html>
