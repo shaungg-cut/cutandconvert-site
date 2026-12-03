@@ -96,9 +96,42 @@
     footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
     footer a { color: var(--ink); }
 
+
+    .nb-stats { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-top: 24px; }
+    .nb-stats > div { border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+    .nb-stats .label { font-size: 12px; color: var(--muted); }
+    .nb-stats .v { font-family: var(--serif); font-size: 28px; line-height: 1.15; }
+    .nb-stats .hl { background: var(--sand); border-color: var(--sand); }
+    .nb-stats .hl .v { color: #D2381C; }
+    .note { font-size: 14px; margin-top: 14px; max-width: 760px; }
+    h3.sub { font-family: var(--sans); font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-top: 40px; }
+    .themes { display: grid; gap: 10px; margin-top: 16px; max-width: 860px; }
+    .th-row { display: grid; grid-template-columns: 190px 1fr 210px; align-items: center; gap: 14px; font-size: 14px; }
+    .th-name { font-weight: 600; }
+    .th-track { position: relative; height: 22px; }
+    .th-bar { display: block; height: 100%; background: var(--s-shop); border-radius: 0 4px 4px 0; min-width: 4px; }
+    .th-track .tip { display: none; position: absolute; bottom: calc(100% + 6px); left: 0; white-space: nowrap; background: var(--ink); color: var(--white); font-size: 13px; padding: 6px 10px; border-radius: 8px; z-index: 2; }
+    .th-row:hover .tip, .th-row:focus .tip { display: block; }
+    .th-val { color: var(--muted); }
+    .th-val b { color: var(--ink); }
+    table.terms tr.win td { background: var(--sand); font-weight: 600; }
+    table.terms td:last-child { font-weight: 600; }
+    .takeaways { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 32px; }
+    .takeaways > div { border-top: 3px solid var(--coral); padding-top: 14px; }
+    .takeaways h3 { font-size: 20px; }
+    .takeaways p { font-size: 15px; margin-top: 6px; }
+    @media (max-width: 860px) {
+      .nb-stats { grid-template-columns: repeat(3, 1fr); }
+      .takeaways { grid-template-columns: 1fr; }
+      .th-row { grid-template-columns: 1fr; gap: 4px; }
+    }
     @media (max-width: 860px) {
       .kpis { grid-template-columns: repeat(2, 1fr); }
       .camps { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 520px) {
+      .nb-stats { grid-template-columns: repeat(2, 1fr); }
+      .nb-stats .v { font-size: 24px; }
     }
     @media (max-width: 420px) {
       .kpi .value { font-size: 28px; }
@@ -220,13 +253,84 @@
     </div>
   </section>
 
+
+  <section class="block">
+    <div class="wrap">
+      <h2>Top non-brand searches</h2>
+      <p class="intro muted">Non-brand searches are shoppers looking for gear, not for Onyx by name. This is how new customers find you, and in November it all ran through Shopping.</p>
+
+      <div class="nb-stats num">
+        <div><p class="label">Impressions</p><p class="v">54,398</p></div>
+        <div><p class="label">Clicks</p><p class="v">237</p></div>
+        <div><p class="label">Spend</p><p class="v">$276.90</p></div>
+        <div><p class="label">Purchases</p><p class="v">2</p></div>
+        <div class="hl"><p class="label">CPA</p><p class="v">$138.45</p></div>
+      </div>
+      <p class="note muted">It's early. Most of Shopping's purchases came from people already searching "Onyx" (8 purchases on $27.41). Non-brand is where the new-customer growth is, and it's the focus for December.</p>
+
+      <h3 class="sub">Clicks by search theme</h3>
+      <div class="themes" role="img" aria-label="Non-brand clicks by theme: Lifting straps 77, Wrist wraps 59, Competitor brand names 34, Lifting belts 16, How-to and research 11, Grips 6, Everything else 34.">
+          <div class="th-row" tabindex="0">
+            <span class="th-name">Lifting straps</span>
+            <span class="th-track"><span class="th-bar" style="width:100.0%"></span><span class="tip">Lifting straps · 77 clicks · $104.59 · 0 purchases</span></span>
+            <span class="th-val num">77 clicks · $104.59</span>
+          </div>
+          <div class="th-row" tabindex="0">
+            <span class="th-name">Wrist wraps</span>
+            <span class="th-track"><span class="th-bar" style="width:76.6%"></span><span class="tip">Wrist wraps · 59 clicks · $71.63 · 1 purchase</span></span>
+            <span class="th-val num">59 clicks · $71.63 · <b>1 purchase</b></span>
+          </div>
+          <div class="th-row" tabindex="0">
+            <span class="th-name">Competitor brand names</span>
+            <span class="th-track"><span class="th-bar" style="width:44.2%"></span><span class="tip">Competitor brand names · 34 clicks · $39.00 · 1 purchase</span></span>
+            <span class="th-val num">34 clicks · $39.00 · <b>1 purchase</b></span>
+          </div>
+          <div class="th-row" tabindex="0">
+            <span class="th-name">Lifting belts</span>
+            <span class="th-track"><span class="th-bar" style="width:20.8%"></span><span class="tip">Lifting belts · 16 clicks · $14.60 · 0 purchases</span></span>
+            <span class="th-val num">16 clicks · $14.60</span>
+          </div>
+          <div class="th-row" tabindex="0">
+            <span class="th-name">How-to and research</span>
+            <span class="th-track"><span class="th-bar" style="width:14.3%"></span><span class="tip">How-to and research · 11 clicks · $7.25 · 0 purchases</span></span>
+            <span class="th-val num">11 clicks · $7.25</span>
+          </div>
+          <div class="th-row" tabindex="0">
+            <span class="th-name">Grips</span>
+            <span class="th-track"><span class="th-bar" style="width:7.8%"></span><span class="tip">Grips · 6 clicks · $6.07 · 0 purchases</span></span>
+            <span class="th-val num">6 clicks · $6.07</span>
+          </div>
+          <div class="th-row" tabindex="0">
+            <span class="th-name">Everything else</span>
+            <span class="th-track"><span class="th-bar" style="width:44.2%"></span><span class="tip">Everything else · 34 clicks · $33.76 · 0 purchases</span></span>
+            <span class="th-val num">34 clicks · $33.76</span>
+          </div>
+      </div>
+
+      <h3 class="sub">Top search terms</h3>
+      <div class="table-scroll">
+        <table class="num terms">
+          <thead><tr><th>Search term</th><th>Impr.</th><th>Clicks</th><th>CTR</th><th>Spend</th><th>Purchases</th><th>CPA</th></tr></thead>
+          <tbody><tr class="win"><td>weightlifting wrist wraps</td><td>256</td><td>1</td><td>0.39%</td><td>$1.07</td><td>1</td><td>$1.07</td></tr><tr class="win"><td>goblin gear</td><td>38</td><td>1</td><td>2.63%</td><td>$1.43</td><td>1</td><td>$1.43</td></tr><tr><td>lifting straps</td><td>8,519</td><td>28</td><td>0.33%</td><td>$36.56</td><td>0</td><td>–</td></tr><tr><td>best lifting straps</td><td>1,218</td><td>4</td><td>0.33%</td><td>$15.43</td><td>0</td><td>–</td></tr><tr><td>leather lifting straps</td><td>670</td><td>7</td><td>1.04%</td><td>$7.97</td><td>0</td><td>–</td></tr><tr><td>lifting straps gym</td><td>595</td><td>4</td><td>0.67%</td><td>$5.67</td><td>0</td><td>–</td></tr><tr><td>weightlifting straps</td><td>481</td><td>3</td><td>0.62%</td><td>$4.27</td><td>0</td><td>–</td></tr><tr><td>leather wrist wraps</td><td>181</td><td>3</td><td>1.66%</td><td>$3.79</td><td>0</td><td>–</td></tr><tr><td>weightlifting wrist straps</td><td>127</td><td>3</td><td>2.36%</td><td>$4.19</td><td>0</td><td>–</td></tr><tr><td>gym accessories for men</td><td>176</td><td>3</td><td>1.7%</td><td>$3.23</td><td>0</td><td>–</td></tr></tbody>
+        </table>
+      </div>
+      <p class="note muted">Purchases that drove sales are highlighted. Google doesn't report revenue by search term, so ROAS is shown at the campaign level above.</p>
+
+      <div class="takeaways">
+        <div><h3>"Lifting straps" is the big prize</h3><p class="muted">8,519 impressions, the most of any search, but only 0.33% clicked. Stronger product titles and images should win more of those clicks.</p></div>
+        <div><h3>Wrist wraps and competitor searches convert</h3><p class="muted">"weightlifting wrist wraps" and "goblin gear" each drove a purchase for under $1.50. We'll give these more room.</p></div>
+        <div><h3>Cut research clicks</h3><p class="muted">How-to searches like "how to use lifting straps" don't buy. We'll exclude them so budget goes to shoppers.</p></div>
+      </div>
+    </div>
+  </section>
+
   <section class="block tinted">
     <div class="wrap">
       <h2>What's next for December</h2>
       <p class="intro muted">December is peak gifting season. Here's how we plan to build on November.</p>
       <div class="steps">
         <div class="step"><div><h3>Capture more brand searches</h3><p class="muted">Brand Search missed about 23% of searches for Onyx. A small budget increase closes that gap at a CPA around $1.</p></div></div>
-        <div class="step"><div><h3>Relaunch Shopping with an optimized feed</h3><p class="muted">Sharper product titles, cleaner images and the right Google product categories for belts, wraps and straps, to bring Shopping's $30.77 CPA down and its 2.84x ROAS up.</p></div></div>
+        <div class="step"><div><h3>Relaunch Shopping with an optimized feed</h3><p class="muted">Sharper product titles, cleaner images and the right Google product categories for belts, wraps and straps, with separate budgets for each, to bring Shopping's $30.77 CPA down and its 2.84x ROAS up.</p></div></div>
         <div class="step"><div><h3>Lean into best sellers for the holidays</h3><p class="muted">Put more budget behind the products and price points that sold in November, timed around holiday shipping cutoffs.</p></div></div>
       </div>
     </div>
