@@ -544,3 +544,79 @@ p { margin: 0; }
   .local-logo-row img.wide { height: 22px; }
   .local-logo-row img.mid { height: 32px; }
 }
+
+/* YouTube page: test-and-learn panels */
+.yt-panels { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.yt-panel { background: var(--ink); color: var(--white); border-radius: 18px; padding: 20px 22px 22px; overflow: hidden; }
+.yt-wide { grid-column: 1 / -1; }
+.yt-ph { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; margin-bottom: 18px; flex-wrap: wrap; }
+.yt-ph .muted-d { color: rgba(255,255,255,.55); font-weight: 400; }
+.yt-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--coral); box-shadow: 0 0 0 4px rgba(255,90,60,.2); }
+.yt-status, .yt-badge { margin-left: auto; font-size: 12px; font-weight: 600; border-radius: 999px; padding: 4px 10px; background: rgba(255,255,255,.1); position: relative; }
+.yt-badge { background: var(--coral); color: var(--ink); }
+.yt-status .t2 { display: none; }
+.yt-panels.in-view .yt-status { background: var(--coral); color: var(--ink); transition: background .3s ease 1.5s, color .3s ease 1.5s; }
+.yt-panels.in-view .yt-status .t1 { display: none; }
+.yt-panels.in-view .yt-status .t2 { display: inline; }
+.yt-cap { font-size: 12px; color: rgba(255,255,255,.6); margin-bottom: 10px; }
+.yt-wide-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 28px; }
+.yt-mgrid { display: grid; grid-template-columns: 30px repeat(4, 1fr); gap: 4px; font-size: 13px; }
+.yt-colh { font-size: 11px; color: rgba(255,255,255,.6); text-align: center; line-height: 1.25; padding-bottom: 4px; align-self: end; }
+.yt-rowh { font-size: 12px; font-weight: 600; color: rgba(255,255,255,.7); display: flex; align-items: center; }
+.yt-cell { text-align: center; padding: 10px 0; border-radius: 6px; background: rgba(255,90,60,var(--a)); font-variant-numeric: tabular-nums; transition: background .5s ease, box-shadow .4s ease; }
+.yt-cell.is-best { font-weight: 700; color: var(--ink); background: var(--coral); }
+.yt-panels.in-view .yt-cell.is-best { box-shadow: 0 0 0 2px var(--white); transition-delay: 1.4s; }
+.yt-hooks { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.yt-hook { display: grid; grid-template-columns: 64px 1fr 44px; align-items: center; gap: 12px; position: relative; padding: 6px; border-radius: 10px; transition: background .4s ease 1.4s; }
+.yt-thumb { position: relative; }
+.yt-thumb svg { display: block; width: 64px; height: 36px; }
+.yt-thumb rect { fill: rgba(255,255,255,.14); }
+.yt-thumb path { fill: var(--white); }
+.yt-thumb b { position: absolute; left: 4px; top: 3px; font-size: 9px; background: var(--ink); padding: 0 4px; border-radius: 3px; }
+.yt-hook-name { display: block; font-size: 13px; margin-bottom: 6px; }
+.yt-meter { display: block; height: 6px; border-radius: 3px; background: rgba(255,255,255,.1); overflow: hidden; }
+.yt-meter span { display: block; height: 100%; width: calc(var(--v) * 100%); background: rgba(255,255,255,.6); border-radius: 0 3px 3px 0; transform-origin: left; transition: transform 1.4s cubic-bezier(.2,.7,.2,1); }
+.yt-hook.is-win .yt-meter span { background: var(--coral); }
+.yt-hook-val { font-size: 14px; font-weight: 600; text-align: right; }
+.yt-win { margin-left: 6px; vertical-align: 1px; font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--coral); opacity: 0; transition: opacity .4s ease 1.5s; }
+.yt-panels.in-view .yt-hook.is-win { background: rgba(255,90,60,.12); }
+.yt-panels.in-view .yt-win { opacity: 1; }
+.yt-ret { width: 100%; height: auto; display: block; }
+.yt-grid line { stroke: rgba(255,255,255,.1); }
+.yt-grid text, .yt-x { fill: rgba(255,255,255,.5); font-size: 10px; font-family: var(--sans); text-anchor: end; }
+.yt-x { text-anchor: middle; }
+.yt-skip { stroke: rgba(255,255,255,.35); stroke-dasharray: 3 4; }
+.yt-skip-t { fill: rgba(255,255,255,.7); font-size: 10px; font-family: var(--sans); }
+.yt-area { fill: rgba(255,90,60,.16); transition: opacity 1s ease 1s; }
+.yt-l-brand { fill: none; stroke: rgba(255,255,255,.6); stroke-width: 2; stroke-dasharray: 5 5; }
+.yt-l-perf { fill: none; stroke: var(--coral); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 0; transition: stroke-dashoffset 1.6s ease; }
+.yt-end { fill: var(--coral); stroke: var(--ink); stroke-width: 2; transition: opacity .4s ease 1.5s; }
+.yt-lab { fill: rgba(255,255,255,.75); font-size: 11px; font-family: var(--sans); font-weight: 600; transition: opacity .4s ease 1.5s; }
+.yt-lab.perf { fill: var(--white); }
+.yt-bars { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; align-items: end; height: 250px; padding-top: 10px; }
+.yt-bar { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; font-size: 12px; }
+.yt-bar span { color: rgba(255,255,255,.75); margin-bottom: 6px; }
+.yt-bar i { display: block; width: 100%; height: calc(var(--h) * 190px); background: rgba(255,255,255,.22); border-radius: 4px 4px 0 0; transform-origin: bottom; transition: transform .8s cubic-bezier(.2,.7,.2,1) var(--d); }
+.yt-bar.is-now i { background: var(--coral); }
+.yt-bar.is-now span { color: var(--white); font-weight: 700; }
+.yt-bar em { font-style: normal; color: rgba(255,255,255,.5); margin-top: 6px; font-size: 11px; }
+.yt-note { font-size: 13px; color: rgba(255,255,255,.65); margin-top: 14px; }
+.yt-disclaim { font-size: 13px; color: var(--muted); margin-top: 14px; }
+.yt-armed:not(.in-view) .yt-meter span { transform: scaleX(0); }
+.yt-armed:not(.in-view) .yt-l-perf { stroke-dashoffset: 1; }
+.yt-armed:not(.in-view) .yt-area,
+.yt-armed:not(.in-view) .yt-end,
+.yt-armed:not(.in-view) .yt-lab { opacity: 0; }
+.yt-armed:not(.in-view) .yt-bar i { transform: scaleY(0); }
+@media (max-width: 900px) {
+  .yt-panels, .yt-wide-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  .yt-panel { padding: 18px 14px; }
+  .yt-colh { font-size: 10px; }
+  .yt-cell { padding: 8px 0; font-size: 12px; }
+  .yt-bars { gap: 6px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .yt-panels * { transition: none !important; }
+}
