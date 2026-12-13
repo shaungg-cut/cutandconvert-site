@@ -11,7 +11,7 @@ BODY = f"""
         <h1>Book out <span class="bh-hl">every weekend.</span></h1>
         <p class="lede">Parents search Google when they're planning a party. We put your bounce house business at the top of those searches, inside your delivery area, so your calendar fills up before your competitors'.</p>
         <div class="actions">
-          <a class="btn btn-coral" href="#contact">Get a free bookings plan</a>
+          <a class="btn btn-coral" href="#contact">Start Google Ads today</a>
           <a class="btn btn-outline" href="#what">What we do</a>
         </div>
       </div>
@@ -206,7 +206,7 @@ BODY = f"""
         </details>
         <details>
           <summary>How much should I spend on ads?</summary>
-          <p class="muted">It depends on your area, your inventory and your season. In your bookings plan, we'll recommend a starting budget based on how many weekends you want to fill.</p>
+          <p class="muted">It depends on your area, your inventory and your season. Before we launch, we'll recommend a starting budget based on how many weekends you want to fill.</p>
         </details>
         <details>
           <summary>Am I locked into a long contract?</summary>
@@ -215,4 +215,4 @@ BODY = f"""
       </div>
     </div>
   </section>
-{cta("Let's fill your calendar, every <em>weekend</em>.", "We'll show you how many parents are searching for bounce house rentals in your area, who they're booking instead, and a simple plan to get you on top. Free, and no Google Ads account needed.", "Free%20bookings%20plan")}"""
+{cta("Let's fill your calendar, every <em>weekend</em>.", "We'll set up your Google Ads, tracking and Google listing, and get you in front of parents searching in your area. No Google Ads experience needed.", "Start%20Google%20Ads")}"""
