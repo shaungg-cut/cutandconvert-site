@@ -86,11 +86,18 @@ def page(path, title, desc, active, body, scripts=""):
     h = head(title, desc)
     if active == "bounce":
         h = h.replace('family=DM+Sans:wght@400;500;600', 'family=DM+Sans:wght@400;500;600&family=Fredoka:wght@500;600;700').replace('<body>', '<body class="theme-bounce">')
+        if path == "bounce/index.html":
+            import json
+            ld = {"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Cut & Convert: Google Ads for Bounce House & Party Rental Businesses",
+                  "url": "https://bounce.cutandconvert.com/", "description": desc, "areaServed": "US",
+                  "address": {"@type": "PostalAddress", "addressLocality": "San Diego", "addressRegion": "CA", "addressCountry": "US"},
+                  "parentOrganization": {"@type": "Organization", "name": "Cut & Convert", "url": "https://cutandconvert.com/"}}
+            h = h.replace('<meta name="robots" content="noindex">', '<meta name="robots" content="index, follow, max-image-preview:large">\n  <link rel="canonical" href="https://bounce.cutandconvert.com/">\n  <meta property="og:type" content="website">\n  <meta property="og:title" content="' + title + '">\n  <meta property="og:description" content="' + desc + '">\n  <meta property="og:url" content="https://bounce.cutandconvert.com/">\n  <script type="application/ld+json">' + json.dumps(ld) + '</script>')
     hdr, ftr = header(active), FOOTER
     if active == "bounce":
         logo = LOGO.replace('<a class="logo" href="/" aria-label="Cut &amp; Convert home">', '<span class="logo" aria-label="Cut &amp; Convert">').replace('</span></a>', '</span></span>')
         hdr = f'<header class="site-header lp-header">\n  <div class="wrap">\n    {logo}\n  </div>\n</header>\n'
-        ftr = f'\n<footer class="site-footer lp-footer">\n  <div class="wrap">\n    {logo}\n    <span>Google Ads for bounce house and party rental businesses · Based in San Diego, CA</span>\n  </div>\n</footer>\n'
+        ftr = f'\n<footer class="site-footer lp-footer">\n  <div class="wrap">\n    {logo}\n    <nav class="footer-nav" aria-label="Footer"><a href="https://bounce.cutandconvert.com/blog/">Blog</a></nav>\n    <span>Google Ads for bounce house and party rental businesses · Based in San Diego, CA</span>\n  </div>\n</footer>\n'
     html = h + hdr + "\n<main>\n" + body + "\n</main>\n" + ftr + scripts + "\n</body>\n</html>\n"
     import re
     state = {"prev": None, "n": 0}
@@ -129,3 +136,8 @@ for name in ["home", "local", "ecommerce", "youtube", "about", "contact", "thank
     mod = {}
     exec((HERE / f"{name}.py").read_text(), {"MARQUEE": MARQUEE, "cta": cta}, mod)
     page(mod["PATH"], mod["TITLE"], mod["DESC"], mod["ACTIVE"], mod["BODY"], mod.get("SCRIPTS", ""))
+
+# Bounce subdomain blog, sitemap and robots
+_blog = {"head": head, "LOGO": LOGO, "REPO": REPO}
+exec((HERE / "bounce_blog.py").read_text(), _blog)
+_blog["build_bounce_blog"](HERE / "bounce_posts")
