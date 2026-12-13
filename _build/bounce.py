@@ -11,9 +11,10 @@ BODY = f"""
         <h1>Book out <span class="bh-hl">every weekend.</span></h1>
         <p class="lede">Parents search Google when they're planning a party. We put your bounce house business at the top of those searches, inside your delivery area, so your calendar fills up before your competitors'.</p>
         <div class="actions">
-          <a class="btn btn-coral" href="#contact">Start Google Ads today</a>
+          <a class="btn btn-coral" href="#contact">Get more bookings</a>
           <a class="btn btn-outline" href="#what">What we do</a>
         </div>
+        <p class="bh-reassure">Free 15-minute call. We handle the setup.</p>
       </div>
       <div class="bh-hero-art">
         <div class="bh-photo">

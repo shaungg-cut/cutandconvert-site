@@ -86,7 +86,8 @@ def page(path, title, desc, active, body, scripts=""):
     h = head(title, desc)
     if active == "bounce":
         h = h.replace('family=DM+Sans:wght@400;500;600', 'family=DM+Sans:wght@400;500;600&family=Fredoka:wght@500;600;700').replace('<body>', '<body class="theme-bounce">')
-        body = body.replace('>Get your free audit</a>', '>Start Google Ads today</a>')
+        body = body.replace('>Get your free audit</a>', '>Get more bookings</a>')
+        body = body.replace('>Email us directly</a>\n      </div>', '>Email us directly</a>\n      </div>\n      <p class="bh-reassure">Free 15-minute call. We handle the setup.</p>')
     hdr = header(active)
     if active == "bounce":
         hdr = hdr.replace('>Book a free audit</a>', '>Get started</a>')

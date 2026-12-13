@@ -693,3 +693,6 @@ p { margin: 0; }
   .bh-chip { animation: none; }
   .theme-bounce .btn, .theme-bounce .card { transition: none; }
 }
+.bh-reassure { font-size: 14px; color: var(--muted); margin-top: -10px; display: flex; align-items: center; gap: 8px; }
+.bh-reassure::before { content: "✓"; display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: var(--bh-grass, #3FBF6B); color: #fff; font-size: 12px; font-weight: 700; }
+.cta-big .bh-reassure { justify-content: center; margin-top: -8px; }
