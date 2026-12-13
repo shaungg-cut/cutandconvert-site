@@ -83,7 +83,10 @@ FOOTER = f"""
 SERVICE = {"bounce": "local", "local": "local", "ecommerce": "ecommerce", "youtube": "youtube"}
 
 def page(path, title, desc, active, body, scripts=""):
-    html = head(title, desc) + header(active) + "\n<main>\n" + body + "\n</main>\n" + FOOTER + scripts + "\n</body>\n</html>\n"
+    h = head(title, desc)
+    if active == "bounce":
+        h = h.replace('family=DM+Sans:wght@400;500;600', 'family=DM+Sans:wght@400;500;600&family=Fredoka:wght@500;600;700').replace('<body>', '<body class="theme-bounce">')
+    html = h + header(active) + "\n<main>\n" + body + "\n</main>\n" + FOOTER + scripts + "\n</body>\n</html>\n"
     import re
     state = {"prev": None, "n": 0}
     def fix(m):

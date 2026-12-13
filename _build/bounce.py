@@ -4,16 +4,26 @@ TITLE = "Google Ads for Bounce House &amp; Party Rental Businesses | Cut &amp; C
 DESC = "Google Ads and local search for bounce house and party rental companies. Book out every weekend in your delivery area."
 
 BODY = f"""
-  <section class="page-hero">
-    <div class="wrap">
-      <span class="pill">Bounce House &amp; Party Rentals</span>
-      <h1>Book out every weekend.</h1>
-      <p class="lede">Parents search Google when they're planning a party. We put your bounce house business at the top of those searches, inside your delivery area, so your calendar fills up before your competitors'.</p>
-      <div class="actions">
-        <a class="btn btn-coral" href="#contact">Get a free audit</a>
-        <a class="btn btn-outline" href="#what">What we do</a>
+  <section class="page-hero bh-hero">
+    <div class="wrap bh-hero-grid">
+      <div class="bh-hero-copy">
+        <span class="pill">Bounce House &amp; Party Rentals</span>
+        <h1>Book out <span class="bh-hl">every weekend.</span></h1>
+        <p class="lede">Parents search Google when they're planning a party. We put your bounce house business at the top of those searches, inside your delivery area, so your calendar fills up before your competitors'.</p>
+        <div class="actions">
+          <a class="btn btn-coral" href="#contact">Get a free audit</a>
+          <a class="btn btn-outline" href="#what">What we do</a>
+        </div>
+      </div>
+      <div class="bh-hero-art">
+        <div class="bh-photo">
+          <img src="https://images.pexels.com/photos/31206169/pexels-photo-31206169.jpeg?auto=compress&cs=tinysrgb&w=720" srcset="https://images.pexels.com/photos/31206169/pexels-photo-31206169.jpeg?auto=compress&cs=tinysrgb&w=480 480w, https://images.pexels.com/photos/31206169/pexels-photo-31206169.jpeg?auto=compress&cs=tinysrgb&w=720 720w, https://images.pexels.com/photos/31206169/pexels-photo-31206169.jpeg?auto=compress&cs=tinysrgb&w=1000 1000w" sizes="(max-width: 860px) 80vw, 420px" alt="Smiling party rental business owner standing in front of an inflatable bounce house" width="600" height="750" fetchpriority="high">
+        </div>
+        <div class="bh-chip bh-chip-a" aria-hidden="true"><span class="bh-chip-ico">✓</span><span><b>New booking</b><br>Combo bouncer · Saturday</span></div>
+        <div class="bh-chip bh-chip-b" aria-hidden="true"><span class="bh-chip-ico bh-g">G</span><span><b>Top of Google</b><br>"bounce house rental near me"</span></div>
       </div>
     </div>
+    <svg class="bh-wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 Q 60 0 120 30 T 240 30 T 360 30 T 480 30 T 600 30 T 720 30 T 840 30 T 960 30 T 1080 30 T 1200 30 T 1320 30 T 1440 30 V60 H0Z"/></svg>
   </section>
 
   <section class="section">
