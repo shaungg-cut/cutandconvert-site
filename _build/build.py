@@ -86,7 +86,11 @@ def page(path, title, desc, active, body, scripts=""):
     h = head(title, desc)
     if active == "bounce":
         h = h.replace('family=DM+Sans:wght@400;500;600', 'family=DM+Sans:wght@400;500;600&family=Fredoka:wght@500;600;700').replace('<body>', '<body class="theme-bounce">')
-    html = h + header(active) + "\n<main>\n" + body + "\n</main>\n" + FOOTER + scripts + "\n</body>\n</html>\n"
+        body = body.replace('>Get your free audit</a>', '>Get my free bookings plan</a>')
+    hdr = header(active)
+    if active == "bounce":
+        hdr = hdr.replace('>Book a free audit</a>', '>Free bookings plan</a>')
+    html = h + hdr + "\n<main>\n" + body + "\n</main>\n" + FOOTER + scripts + "\n</body>\n</html>\n"
     import re
     state = {"prev": None, "n": 0}
     def fix(m):

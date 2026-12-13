@@ -11,7 +11,7 @@ BODY = f"""
         <h1>Book out <span class="bh-hl">every weekend.</span></h1>
         <p class="lede">Parents search Google when they're planning a party. We put your bounce house business at the top of those searches, inside your delivery area, so your calendar fills up before your competitors'.</p>
         <div class="actions">
-          <a class="btn btn-coral" href="#contact">Get a free audit</a>
+          <a class="btn btn-coral" href="#contact">Get a free bookings plan</a>
           <a class="btn btn-outline" href="#what">What we do</a>
         </div>
       </div>
@@ -180,9 +180,9 @@ BODY = f"""
     <div class="wrap">
       <h2>How it works</h2>
       <div class="steps steps-4">
-        <div class="step"><span class="num">01</span><h3>Audit</h3><p>We review your Google Ads, Business Profile and website, and show you where bookings are slipping away.</p></div>
+        <div class="step"><span class="num">01</span><h3>Research</h3><p>We look at what parents in your area search for, who shows up today, and how your website and Google listing stack up.</p></div>
         <div class="step"><span class="num">02</span><h3>Fix</h3><p>We clean up your listing, tracking and booking path so every lead counts.</p></div>
-        <div class="step"><span class="num">03</span><h3>Launch</h3><p>We launch campaigns by unit and by area, timed to your season.</p></div>
+        <div class="step"><span class="num">03</span><h3>Launch</h3><p>We set up your Google Ads account and launch campaigns by unit and by area, timed to your season.</p></div>
         <div class="step"><span class="num">04</span><h3>Grow</h3><p>We watch bookings weekly, cut what doesn't work and put more behind what does.</p></div>
       </div>
     </div>
@@ -197,12 +197,16 @@ BODY = f"""
           <p class="muted">We work with all kinds of party and event rental businesses: inflatables, water slides, tents, tables and chairs, concessions and games.</p>
         </details>
         <details>
+          <summary>I've never run Google Ads. Is that OK?</summary>
+          <p class="muted">Totally. Most rental businesses we talk to haven't. We set up your account, tracking and campaigns from scratch, and explain everything in plain English.</p>
+        </details>
+        <details>
           <summary>Will this work with my booking software?</summary>
           <p class="muted">Usually yes. We set up tracking so bookings from your online calendar, calls and quote forms all count toward your results.</p>
         </details>
         <details>
           <summary>How much should I spend on ads?</summary>
-          <p class="muted">It depends on your area, your inventory and your season. After the audit, we'll recommend a starting budget based on how many weekends you want to fill.</p>
+          <p class="muted">It depends on your area, your inventory and your season. In your bookings plan, we'll recommend a starting budget based on how many weekends you want to fill.</p>
         </details>
         <details>
           <summary>Am I locked into a long contract?</summary>
@@ -211,4 +215,4 @@ BODY = f"""
       </div>
     </div>
   </section>
-{cta("Let's fill your calendar, every <em>weekend</em>.", "Start with a free audit of your Google Ads and Business Profile. You'll see exactly where party bookings are going to competitors.", "Free%20bounce%20house%20audit")}"""
+{cta("Let's fill your calendar, every <em>weekend</em>.", "We'll show you how many parents are searching for bounce house rentals in your area, who they're booking instead, and a simple plan to get you on top. Free, and no Google Ads account needed.", "Free%20bookings%20plan")}"""
