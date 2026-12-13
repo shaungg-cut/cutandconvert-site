@@ -9,7 +9,7 @@ POSTS_DIR = Path(__file__).parent / "bounce_posts" if "__file__" in globals() el
 
 def load_posts(d):
     posts = []
-    for f in sorted(d.glob("*.md"), reverse=True):
+    for f in sorted(d.glob("20[0-9][0-9]-*.md"), reverse=True):
         meta_raw, body = f.read_text().split("\n---\n", 1)
         meta = dict(l.split(": ", 1) for l in meta_raw.strip().splitlines())
         slug = f.stem[11:]
@@ -95,6 +95,11 @@ def build_bounce_blog(posts_dir):
     </header>
     <div class="wrap narrow post-body">
 {p["html"]}
+      <aside class="post-author">
+        <p class="post-author-name">About the author</p>
+        <p><strong>Shaun Malinao</strong> is the founder of Cut &amp; Convert and has spent 10+ years running Google and YouTube ads, from national brands to local businesses. <a href="{MAIN}/about/">More about Shaun</a>.</p>
+        <p class="post-how">How this article was made: drafted with help from AI, then fact-checked and edited by Shaun before publishing.</p>
+      </aside>
     </div>
   </article>
 {CTA}</main>'''

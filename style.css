@@ -736,3 +736,7 @@ p { margin: 0; }
 .post-body strong { color: var(--ink); }
 .bh-post-cta .bh-reassure { justify-content: center; margin-top: -8px; }
 .wrap.narrow { max-width: 760px; }
+.post-author { margin-top: 48px; padding: 22px 24px; border-radius: 22px; background: var(--bh-sky, #EAF5FF); font-size: 16px; line-height: 1.6; }
+.post-author p { margin: 0 0 8px; }
+.post-author-name { font-family: var(--round, inherit); font-weight: 600; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: var(--bh-blue, #1F6FD6); }
+.post-author .post-how { font-size: 14px; color: var(--muted); margin: 0; }
