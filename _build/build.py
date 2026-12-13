@@ -86,12 +86,12 @@ def page(path, title, desc, active, body, scripts=""):
     h = head(title, desc)
     if active == "bounce":
         h = h.replace('family=DM+Sans:wght@400;500;600', 'family=DM+Sans:wght@400;500;600&family=Fredoka:wght@500;600;700').replace('<body>', '<body class="theme-bounce">')
-        body = body.replace('>Get your free audit</a>', '>Get more bookings</a>')
-        body = body.replace('>Email us directly</a>\n      </div>', '>Email us directly</a>\n      </div>\n      <p class="bh-reassure">Free 15-minute call. We handle the setup.</p>')
-    hdr = header(active)
+    hdr, ftr = header(active), FOOTER
     if active == "bounce":
-        hdr = hdr.replace('>Book a free audit</a>', '>Get started</a>')
-    html = h + hdr + "\n<main>\n" + body + "\n</main>\n" + FOOTER + scripts + "\n</body>\n</html>\n"
+        logo = LOGO.replace('<a class="logo" href="/" aria-label="Cut &amp; Convert home">', '<span class="logo" aria-label="Cut &amp; Convert">').replace('</span></a>', '</span></span>')
+        hdr = f'<header class="site-header lp-header">\n  <div class="wrap">\n    {logo}\n  </div>\n</header>\n'
+        ftr = f'\n<footer class="site-footer lp-footer">\n  <div class="wrap">\n    {logo}\n    <span>Google Ads for bounce house and party rental businesses · Based in San Diego, CA</span>\n  </div>\n</footer>\n'
+    html = h + hdr + "\n<main>\n" + body + "\n</main>\n" + ftr + scripts + "\n</body>\n</html>\n"
     import re
     state = {"prev": None, "n": 0}
     def fix(m):
@@ -115,7 +115,8 @@ def page(path, title, desc, active, body, scripts=""):
         return '<section class="' + " ".join(cls) + '"'
     html = re.sub(r'<section class="([^"]*)"', fix, html)
     svc = SERVICE.get(active)
-    html = html.replace('href="#contact"', f'href="/contact/?service={svc}"' if svc else 'href="/contact/"')
+    if active != "bounce":
+        html = html.replace('href="#contact"', f'href="/contact/?service={svc}"' if svc else 'href="/contact/"')
     if active == "bounce":
         # Served from bounce.cutandconvert.com, so point shared links and assets at the main site
         html = re.sub(r'(href|src)="/', r'\1="https://cutandconvert.com/', html)
@@ -124,7 +125,7 @@ def page(path, title, desc, active, body, scripts=""):
     out.write_text(html)
     print("wrote", out)
 
-for name in ["home", "local", "ecommerce", "youtube", "about", "contact", "thanks", "bounce"]:
+for name in ["home", "local", "ecommerce", "youtube", "about", "contact", "thanks", "bounce", "bounce_thanks"]:
     mod = {}
     exec((HERE / f"{name}.py").read_text(), {"MARQUEE": MARQUEE, "cta": cta}, mod)
     page(mod["PATH"], mod["TITLE"], mod["DESC"], mod["ACTIVE"], mod["BODY"], mod.get("SCRIPTS", ""))

@@ -696,3 +696,19 @@ p { margin: 0; }
 .bh-reassure { font-size: 14px; color: var(--muted); margin-top: -10px; display: flex; align-items: center; gap: 8px; }
 .bh-reassure::before { content: "✓"; display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: var(--bh-grass, #3FBF6B); color: #fff; font-size: 12px; font-weight: 700; }
 .cta-big .bh-reassure { justify-content: center; margin-top: -8px; }
+/* bounce landing: strict header/footer + form */
+.lp-header .wrap { justify-content: flex-start; }
+.lp-footer .wrap { justify-content: space-between; }
+.bh-form-section .wrap.bh-form-wrap { display: grid; grid-template-columns: .9fr 1.1fr; gap: 56px; align-items: start; text-align: left; }
+.bh-form-copy { display: flex; flex-direction: column; gap: 20px; align-items: flex-start; }
+.bh-form-copy h2 { text-align: left; }
+.bh-form { background: var(--white); border-radius: 28px; padding: 28px; box-shadow: 0 0 0 2px #D7E8FA, 0 18px 40px rgba(22,33,62,.10); width: 100%; }
+.bh-form .bh-reassure { justify-content: center; margin-top: 0; }
+.bh-form .btn-block { border-radius: 999px; }
+.bh-thanks .wrap { min-height: 50vh; justify-content: center; }
+@media (max-width: 860px) {
+  .bh-form-section .wrap.bh-form-wrap { grid-template-columns: 1fr; gap: 28px; }
+  .bh-form { padding: 20px; }
+}
+.bh-form-section .bh-form-copy h2 { font-size: clamp(34px, 4.2vw, 52px); }
+.cta-big .bh-form .bh-reassure, .bh-form .bh-reassure { font-size: 14px; }

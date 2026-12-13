@@ -216,4 +216,81 @@ BODY = f"""
       </div>
     </div>
   </section>
-{cta("Let's fill your calendar, every <em>weekend</em>.", "We'll set up your Google Ads, tracking and Google listing, and get you in front of parents searching in your area. No Google Ads experience needed.", "Start%20Google%20Ads")}"""
+  <section class="cta-big bh-form-section" id="contact">
+    <div class="wrap bh-form-wrap">
+      <div class="bh-form-copy">
+        <h2>Let's fill your calendar, every <em>weekend</em>.</h2>
+        <p>Tell us about your rental business. We'll set up your Google Ads, tracking and Google listing, and get you in front of parents searching in your area.</p>
+        <ul class="check-list">
+          <li>Free 15-minute call</li>
+          <li>We handle the setup</li>
+          <li>No Google Ads experience needed</li>
+        </ul>
+      </div>
+      <form class="lead-form bh-form" action="https://cutandconvert.com/contact/send.php" method="post" novalidate>
+        <p class="form-error" role="alert" hidden>Something went wrong sending your info. Please check the fields and try again.</p>
+        <input type="hidden" name="source" value="bounce">
+        <input type="hidden" name="services[]" value="Bounce House">
+        <div class="field-row">
+          <div class="field">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="website">Business name</label>
+            <input id="website" name="website" type="text" autocomplete="organization">
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="area">City or service area</label>
+            <input id="area" name="area" type="text" placeholder="e.g. Chula Vista">
+          </div>
+          <div class="field">
+            <label for="spend">Running Google Ads now?</label>
+            <select id="spend" name="spend">
+              <option value="">Select one</option>
+              <option>No, never have</option>
+              <option>Tried it before</option>
+              <option>Yes, running now</option>
+            </select>
+          </div>
+        </div>
+        <div class="hp" aria-hidden="true">
+          <label for="company_url">Leave this field empty</label>
+          <input id="company_url" name="company_url" type="text" tabindex="-1" autocomplete="off">
+        </div>
+        <button class="btn btn-coral btn-block btn-lg" type="submit">Get more bookings</button>
+        <p class="bh-reassure">Free 15-minute call. We handle the setup.</p>
+      </form>
+    </div>
+  </section>
+"""
+
+SCRIPTS = """
+<script>
+(function () {
+  if (new URLSearchParams(location.search).get('error')) document.querySelector('.form-error').hidden = false;
+  var form = document.querySelector('.bh-form');
+  form.addEventListener('submit', function (e) {
+    var ok = true;
+    ['name', 'phone', 'email'].forEach(function (id) {
+      var el = document.getElementById(id), v = el.value.trim();
+      var bad = !v || (id === 'email' && !/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(v)) || (id === 'phone' && v.replace(/\\D/g, '').length < 10);
+      el.setAttribute('aria-invalid', bad ? 'true' : 'false');
+      if (bad && ok) { el.focus(); ok = false; }
+    });
+    if (!ok) e.preventDefault();
+  });
+})();
+</script>"""

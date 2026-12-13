@@ -10,19 +10,12 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;600&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cutandconvert.com/style.css?v=227dfb09">
+  <link rel="stylesheet" href="https://cutandconvert.com/style.css?v=a3653d37">
 </head>
 <body class="theme-bounce">
-<header class="site-header">
+<header class="site-header lp-header">
   <div class="wrap">
-    <a class="logo" href="https://cutandconvert.com/" aria-label="Cut &amp; Convert home"><span>Cut</span><span class="amp">&amp;</span><span>Convert</span></a>
-    <nav class="nav" aria-label="Main">
-      <a href="https://cutandconvert.com/local/">Local Business</a>
-      <a href="https://cutandconvert.com/ecommerce/">Ecommerce</a>
-      <a href="https://cutandconvert.com/youtube-creative/">YouTube Creative</a>
-      <a href="https://cutandconvert.com/about/">About</a>
-      <a class="btn btn-ink" href="https://cutandconvert.com/contact/?service=local">Get started</a>
-    </nav>
+    <span class="logo" aria-label="Cut &amp; Convert"><span>Cut</span><span class="amp">&amp;</span><span>Convert</span></span>
   </div>
 </header>
 
@@ -35,7 +28,7 @@
         <h1>Book out <span class="bh-hl">every weekend.</span></h1>
         <p class="lede">Parents search Google when they're planning a party. We put your bounce house business at the top of those searches, inside your delivery area, so your calendar fills up before your competitors'.</p>
         <div class="actions">
-          <a class="btn btn-coral" href="https://cutandconvert.com/contact/?service=local">Get more bookings</a>
+          <a class="btn btn-coral" href="#contact">Get more bookings</a>
           <a class="btn btn-outline" href="#what">What we do</a>
         </div>
         <p class="bh-reassure">Free 15-minute call. We handle the setup.</p>
@@ -240,33 +233,90 @@
       </div>
     </div>
   </section>
-
-  <section class="cta-big tinted" id="contact">
-    <div class="wrap">
-      <h2>Let's fill your calendar, every <em>weekend</em>.</h2>
-      <p>We'll set up your Google Ads, tracking and Google listing, and get you in front of parents searching in your area. No Google Ads experience needed.</p>
-      <div class="cta-actions">
-        <a class="btn btn-coral btn-lg" href="https://cutandconvert.com/contact/?service=local">Get more bookings</a>
-        <a class="btn btn-outline btn-lg" href="mailto:shaunmalinao@gmail.com?subject=Start%20Google%20Ads">Email us directly</a>
+  <section class="cta-big bh-form-section tinted" id="contact">
+    <div class="wrap bh-form-wrap">
+      <div class="bh-form-copy">
+        <h2>Let's fill your calendar, every <em>weekend</em>.</h2>
+        <p>Tell us about your rental business. We'll set up your Google Ads, tracking and Google listing, and get you in front of parents searching in your area.</p>
+        <ul class="check-list">
+          <li>Free 15-minute call</li>
+          <li>We handle the setup</li>
+          <li>No Google Ads experience needed</li>
+        </ul>
       </div>
-      <p class="bh-reassure">Free 15-minute call. We handle the setup.</p>
+      <form class="lead-form bh-form" action="https://cutandconvert.com/contact/send.php" method="post" novalidate>
+        <p class="form-error" role="alert" hidden>Something went wrong sending your info. Please check the fields and try again.</p>
+        <input type="hidden" name="source" value="bounce">
+        <input type="hidden" name="services[]" value="Bounce House">
+        <div class="field-row">
+          <div class="field">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="website">Business name</label>
+            <input id="website" name="website" type="text" autocomplete="organization">
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="area">City or service area</label>
+            <input id="area" name="area" type="text" placeholder="e.g. Chula Vista">
+          </div>
+          <div class="field">
+            <label for="spend">Running Google Ads now?</label>
+            <select id="spend" name="spend">
+              <option value="">Select one</option>
+              <option>No, never have</option>
+              <option>Tried it before</option>
+              <option>Yes, running now</option>
+            </select>
+          </div>
+        </div>
+        <div class="hp" aria-hidden="true">
+          <label for="company_url">Leave this field empty</label>
+          <input id="company_url" name="company_url" type="text" tabindex="-1" autocomplete="off">
+        </div>
+        <button class="btn btn-coral btn-block btn-lg" type="submit">Get more bookings</button>
+        <p class="bh-reassure">Free 15-minute call. We handle the setup.</p>
+      </form>
     </div>
   </section>
 
 </main>
 
-<footer class="site-footer">
+<footer class="site-footer lp-footer">
   <div class="wrap">
-    <a class="logo" href="https://cutandconvert.com/" aria-label="Cut &amp; Convert home"><span>Cut</span><span class="amp">&amp;</span><span>Convert</span></a>
-    <nav class="footer-nav" aria-label="Footer">
-      <a href="https://cutandconvert.com/local/">Local Business</a>
-      <a href="https://cutandconvert.com/ecommerce/">Ecommerce</a>
-      <a href="https://cutandconvert.com/youtube-creative/">YouTube Creative</a>
-      <a href="https://cutandconvert.com/about/">About</a>
-    </nav>
-    <span>Based in San Diego, CA · Working with clients nationwide</span>
+    <span class="logo" aria-label="Cut &amp; Convert"><span>Cut</span><span class="amp">&amp;</span><span>Convert</span></span>
+    <span>Google Ads for bounce house and party rental businesses · Based in San Diego, CA</span>
   </div>
 </footer>
 
+<script>
+(function () {
+  if (new URLSearchParams(location.search).get('error')) document.querySelector('.form-error').hidden = false;
+  var form = document.querySelector('.bh-form');
+  form.addEventListener('submit', function (e) {
+    var ok = true;
+    ['name', 'phone', 'email'].forEach(function (id) {
+      var el = document.getElementById(id), v = el.value.trim();
+      var bad = !v || (id === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) || (id === 'phone' && v.replace(/\D/g, '').length < 10);
+      el.setAttribute('aria-invalid', bad ? 'true' : 'false');
+      if (bad && ok) { el.focus(); ok = false; }
+    });
+    if (!ok) e.preventDefault();
+  });
+})();
+</script>
 </body>
 </html>
