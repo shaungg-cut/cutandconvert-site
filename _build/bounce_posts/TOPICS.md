@@ -3,7 +3,7 @@ Audience: bounce house and party rental business OWNERS (not parents). Goal: ran
 Pick the first unchecked topic, write it, then check it off here. Add new ideas to the bottom when the list gets short.
 
 - [x] How to get more bounce house rentals (10 ways)
-- [ ] Google Business Profile for bounce house companies: setup and ranking checklist
+- [x] Google Business Profile for bounce house companies: setup and ranking checklist
 - [ ] Google Ads for bounce house rentals: a beginner's guide
 - [ ] How much should a party rental business spend on Google Ads?
 - [ ] How to get more Google reviews for your bounce house business
