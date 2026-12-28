@@ -5,7 +5,7 @@ Pick the first unchecked topic, write it, then check it off here. Add new ideas 
 - [x] How to get more bounce house rentals (10 ways)
 - [ ] Google Business Profile for bounce house companies: setup and ranking checklist
 - [ ] Google Ads for bounce house rentals: a beginner's guide
-- [ ] How much should a party rental business spend on Google Ads?
+- [x] How much should a party rental business spend on Google Ads?
 - [ ] How to get more Google reviews for your bounce house business
 - [ ] Water slide rental marketing: how to book out summer
 - [ ] Bounce house website must-haves that turn visitors into bookings
